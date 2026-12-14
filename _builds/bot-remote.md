@@ -38,7 +38,7 @@ being at my desk. So I built a phone-friendly control panel.
 - **Monitor open positions**, win rate, and P&L
 - Read the **activity feed and run details** for each run the bot makes
 - **Ask the bot** about positions or request analysis from the chat tab
-- Tail the **live console** and switch OG / PHD strategy mode
+- Tail the **live console** and switch between **strategy modes**
 
 ## How it's built
 

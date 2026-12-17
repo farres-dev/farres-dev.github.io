@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="title description">
+  <title id="title">OmiFeed</title>
+  <desc id="description">An illustration of three topic feeds bringing articles and videos into one reading dashboard.</desc>
+  <rect width="800" height="600" fill="#0d0d0d"/>
+  <g fill="none" stroke="#1b1b1b">
+    <path d="M0 160h800M0 300h800M0 440h800"/>
+  </g>
+  <text x="64" y="100" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="500" fill="#ede9e3">OmiFeed</text>
+  <text x="65" y="133" font-family="Inter,Arial,sans-serif" font-size="14" letter-spacing="3" fill="#c9b99a">FOLLOW YOUR INTERESTS</text>
+  <g fill="#131313" stroke="#37332c" stroke-width="1.5">
+    <rect x="64" y="178" width="212" height="300" rx="16"/>
+    <rect x="294" y="178" width="212" height="300" rx="16"/>
+    <rect x="524" y="178" width="212" height="300" rx="16"/>
+  </g>
+  <g fill="#c9b99a">
+    <circle cx="88" cy="209" r="4"/>
+    <circle cx="318" cy="209" r="4"/>
+    <circle cx="548" cy="209" r="4"/>
+  </g>
+  <g font-family="Inter,Arial,sans-serif" font-size="15" fill="#ede9e3">
+    <text x="102" y="214">AI &amp; Technology</text>
+    <text x="332" y="214">Investing</text>
+    <text x="562" y="214">World News</text>
+  </g>
+  <g fill="#1d1b18" stroke="#37332c">
+    <rect x="82" y="239" width="176" height="97" rx="8"/>
+    <rect x="312" y="239" width="176" height="154" rx="8"/>
+    <rect x="542" y="239" width="176" height="97" rx="8"/>
+    <rect x="82" y="351" width="176" height="108" rx="8"/>
+    <rect x="312" y="408" width="176" height="51" rx="8"/>
+    <rect x="542" y="351" width="176" height="108" rx="8"/>
+  </g>
+  <g fill="none" stroke="#c9b99a" stroke-width="3" stroke-linecap="round">
+    <path d="M99 260h99M99 278h140M99 296h123M99 314h86"/>
+    <path d="M329 260h105M329 278h140M329 296h117M329 314h135M329 332h94M329 350h128M329 368h80"/>
+    <path d="M559 260h120M559 278h139M559 296h102M559 314h130"/>
+    <path d="M559 373h114M559 391h140M559 409h122M559 427h78"/>
+    <path d="M329 426h128M329 443h92"/>
+  </g>
+  <path d="M156 375v59l44-29z" fill="#c9b99a"/>
+  <text x="64" y="541" font-family="Inter,Arial,sans-serif" font-size="20" letter-spacing="3" fill="#ede9e3">DISCOVER · READ · SAVE</text>
+</svg>
